@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission Success — Competitive Exam Coaching in Azimabad, Balasore</title>
+  <meta
+    name="description"
+    content="Mission Success, Azimabad, Balasore — Focused coaching for SSC, Railway, and UPSC exams. Small batches, experienced faculty, structured study material. Rated 4.8★ (140+ reviews)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Demo Notice Ribbon -->
+  <div class="demo-ribbon" id="demoRibbon" role="region" aria-label="Demo notice">
+    <div class="container demo-ribbon__inner">
+      <p>
+        <span class="demo-pill">DEMO PREVIEW</span>
+        Interactive website concept for <strong>Mission Success, Balasore</strong>. Sample fees, batch timings &amp; contact number are placeholders.
+      </p>
+      <button type="button" class="demo-ribbon__close" id="closeRibbon" aria-label="Dismiss demo notice">&times;</button>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Mission Success home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <rect width="40" height="40" rx="11" fill="#0F2942"/>
+            <path d="M9 28L16.5 13L21.5 22L25.5 16L31 28H9Z" fill="#E8921F"/>
+            <circle cx="29" cy="11.5" r="3" fill="#2DD4BF"/>
+            <path d="M9 31.5H31" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong data-i18n="brandName">Mission Success</strong>
+          <small data-i18n="brandSub">Azimabad, Balasore • ଓଡ଼ିଶା</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#courses" data-i18n="navCourses">Courses</a>
+        <a href="#why-us" data-i18n="navWhy">Why Us</a>
+        <a href="#batches" data-i18n="navBatches">Batches</a>
+        <a href="#mock-test" data-i18n="navMock">Mock Test</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language between English and Odia">
+          <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+          <span class="lang-toggle__sep">/</span>
+          <span class="lang-toggle__opt" data-lang="or">ଓଡ଼ିଆ</span>
+        </button>
+        <button type="button" class="btn btn--amber btn--sm open-demo-modal" data-course="SSC Foundation" data-i18n="ctaDemo">
+          Book Free Demo
+        </button>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#courses" data-i18n="navCourses">Courses</a>
+      <a href="#why-us" data-i18n="navWhy">Why Us</a>
+      <a href="#batches" data-i18n="navBatches">Batches</a>
+      <a href="#mock-test" data-i18n="navMock">Mock Test</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <button type="button" class="btn btn--amber btn--full open-demo-modal" data-course="SSC Foundation" data-i18n="ctaDemo">
+        Book Free Demo
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero-badges">
+            <span class="rating-badge">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="#F59E0B" aria-hidden="true">
+                <path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/>
+              </svg>
+              <strong>4.8 / 5</strong> (140+ Reviews)
+            </span>
+            <span class="status-badge" id="liveStatusBadge">
+              <span class="status-dot"></span>
+              <span id="liveStatusText">Mon–Sat: 6 AM – 10 PM</span>
+            </span>
+          </div>
+
+          <h1 data-i18n="heroTitle">
+            Crack <span class="text-accent">SSC, Railway &amp; UPSC</span> with Clarity — Not Crowded Classrooms.
+          </h1>
+          <p class="hero__lead" data-i18n="heroLead">
+            Trusted in <strong>Azimabad, Balasore</strong> for grassroot-level conceptual teaching, structured study materials, and focused small batches built for government job aspirants.
+          </p>
+
+          <div class="hero__ctas">
+            <button type="button" class="btn btn--amber btn--lg open-demo-modal" data-course="SSC Foundation">
+              <span data-i18n="ctaDemoFull">Book Free Demo Class</span>
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <a href="#mock-test" class="btn btn--ghost-light btn--lg" data-i18n="ctaMock">
+              Try 3-Min Mock Test
+            </a>
+          </div>
+
+          <div class="hero__location">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M10 18s6-5.2 6-10a6 6 0 10-12 0c0 4.8 6 10 6 10z"/>
+              <circle cx="10" cy="8" r="2.2"/>
+            </svg>
+            <span>Near Sarpmind College, Azimabad, Balasore – 756001</span>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Roadmap Card -->
+        <aside class="roadmap-card" aria-label="Interactive exam preparation roadmap">
+          <div class="roadmap-card__head">
+            <div>
+              <span class="micro-label">EXAM ROADMAP</span>
+              <h2>Pick Your Target Goal</h2>
+            </div>
+            <span class="roadmap-chip">Demo Plan</span>
+          </div>
+
+          <div class="roadmap-tabs" role="tablist" aria-label="Select exam track">
+            <button type="button" class="roadmap-tab is-active" role="tab" aria-selected="true" data-track="ssc">SSC</button>
+            <button type="button" class="roadmap-tab" role="tab" aria-selected="false" data-track="railway">Railway</button>
+            <button type="button" class="roadmap-tab" role="tab" aria-selected="false" data-track="upsc">UPSC</button>
+          </div>
+
+          <div class="roadmap-body" id="roadmapBody">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="roadmap-card__foot">
+            <div>
+              <small>Next sample orientation</small>
+              <strong id="roadmapDate">Monday • 7:00 AM &amp; 4:30 PM</strong>
+            </div>
+            <button type="button" class="btn btn--teal btn--sm open-demo-modal" id="roadmapCta" data-course="SSC Foundation">
+              Reserve Seat
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust Metrics Strip -->
+    <section class="stats-strip" aria-label="Institute highlights">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="4.8" data-decimals="1">0</span><span class="stat-unit">★</span></div>
+          <p class="stat-label">Public Rating (Justdial)</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="140">0</span><span class="stat-unit">+</span></div>
+          <p class="stat-label">Verified Student Reviews</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">16<span class="stat-unit"> hrs</span></div>
+          <p class="stat-label">Open Daily (Mon–Sat, 6 AM–10 PM)</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">Small</div>
+          <p class="stat-label">Focused Batch Size for Doubt Care</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="eyebrowCourses">STRUCTURED PROGRAMS</span>
+            <h2 data-i18n="headingCourses">Target-Oriented Courses for Govt. Exams</h2>
+            <p class="section-desc">
+              From beginner fundamentals to exam-level speed practice. Confirm exact fees &amp; latest batch schedules at the Azimabad center.
+            </p>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter courses by exam">
+            <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="ssc">SSC</button>
+            <button type="button" class="filter-pill" data-filter="railway">Railway</button>
+            <button type="button" class="filter-pill" data-filter="upsc">UPSC</button>
+            <button type="button" class="filter-pill" data-filter="other">State &amp; Banking</button>
+          </div>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Cards populated cleanly by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Mission Success -->
+    <section class="section section--tinted" id="why-us">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow" data-i18n="eyebrowWhy">WHY STUDENTS CHOOSE US</span>
+          <h2 data-i18n="headingWhy">Built Around Concept Clarity &amp; Personal Attention</h2>
+          <p class="section-desc">
+            Key strengths consistently highlighted in public student feedback for Mission Success, Azimabad.
+          </p>
+        </div>
+
+        <div class="why-layout">
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon feature-icon--navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3L2 9l10 6 10-6-10-6z"/><path d="M6 11.5V16c0 1.8 2.7 3.5 6 3.5s6-1.7 6-3.5v-4.5"/>
+                </svg>
+              </div>
+              <h3>Grassroot-Level Teaching</h3>
+              <p>Starts from core fundamentals so first-time aspirants and beginners never feel left behind in Maths, Reasoning, or GS.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon feature-icon--amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+              </div>
+              <h3>Focused Small Batches</h3>
+              <p>Structured class strength prevents overcrowding, letting faculty track progress and clear individual doubts comfortably.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon feature-icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                </svg>
+              </div>
+              <h3>Structured Study Material</h3>
+              <p>Exam-aligned notes, chapter practice sheets, and revision handouts designed specifically for SSC, Railway, and UPSC stages.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon feature-icon--navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>
+                </svg>
+              </div>
+              <h3>Flexible Morning-to-Night Hours</h3>
+              <p>Open Monday to Saturday from 6:00 AM to 10:00 PM — convenient for college students and working aspirants in Balasore.</p>
+            </article>
+          </div>
+
+          <!-- Comparison Panel -->
+          <div class="compare-card">
+            <span class="micro-label micro-label--light">THE DIFFERENCE</span>
+            <h3>How Focused Coaching Helps</h3>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-bad">✕ 150+ crowded lecture halls</span>
+                <span class="compare-good">✓ Controlled batch strength for focus</span>
+              </li>
+              <li>
+                <span class="compare-bad">✕ Jumping straight to shortcuts</span>
+                <span class="compare-good">✓ Grassroot basics before speed drills</span>
+              </li>
+              <li>
+                <span class="compare-bad">✕ Random scattered PDFs</span>
+                <span class="compare-good">✓ Structured topic-wise study notes</span>
+              </li>
+              <li>
+                <span class="compare-bad">✕ Fixed single timing slot</span>
+                <span class="compare-good">✓ 6 AM – 10 PM daily center access</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn--amber btn--full open-demo-modal" data-course="SSC Foundation">
+              Experience a Free Demo Class
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Batch Timetable Section -->
+    <section class="section" id="batches">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="eyebrowBatches">TIMETABLE (SAMPLE)</span>
+            <h2 data-i18n="headingBatches">Upcoming Offline Batch Slots</h2>
+            <p class="section-desc">
+              Illustrative sample schedule based on Mon–Sat (6:00 AM – 10:00 PM) center hours. Confirm live seat availability on enquiry.
+            </p>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter batches by time of day">
+            <button type="button" class="batch-pill is-active" data-slot="all">All Slots</button>
+            <button type="button" class="batch-pill" data-slot="morning">Morning</button>
+            <button type="button" class="batch-pill" data-slot="day">Day</button>
+            <button type="button" class="batch-pill" data-slot="evening">Evening</button>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="batch-table">
+              <thead>
+                <tr>
+                  <th>Batch / Exam</th>
+                  <th>Timing (Mon–Sat)</th>
+                  <th>Level</th>
+                  <th>Focus</th>
+                  <th>Status <span class="sample-tag">Sample</span></th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="batchTableBody">
+                <!-- Populated by script.js -->
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span><strong>Sunday:</strong> Closed (ideal for self-revision &amp; full-length home practice tests).</span>
+            <span>Need a custom slot? <a href="#contact">Send an enquiry &rarr;</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Mock Test -->
+    <section class="section section--navy" id="mock-test">
+      <div class="container">
+        <div class="mock-layout">
+          <div class="mock-intro">
+            <span class="eyebrow eyebrow--amber" data-i18n="eyebrowMock">INTERACTIVE FEATURE DEMO</span>
+            <h2 data-i18n="headingMock">Test Your Exam Readiness in 3 Minutes</h2>
+            <p>
+              A live website can engage students 24/7 — not just share a phone number. Try this 5-question SSC / Railway / Odisha GK warm-up quiz built right into the page.
+            </p>
+            <ul class="mock-perks">
+              <li><span>✓</span> Instant answer check &amp; short explanation</li>
+              <li><span>✓</span> Real-time countdown timer</li>
+              <li><span>✓</span> Final scorecard &amp; prep tip</li>
+            </ul>
+            <div class="mock-meta">
+              <div class="mock-stat">
+                <strong>5</strong>
+                <span>Questions</span>
+              </div>
+              <div class="mock-stat">
+                <strong>03:00</strong>
+                <span>Timer</span>
+              </div>
+              <div class="mock-stat">
+                <strong>+2 / 0</strong>
+                <span>No Neg. Mark</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quiz-card" id="quizCard" aria-live="polite">
+            <!-- Quiz rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Feedback Highlights -->
+    <section class="section section--tinted" id="reviews">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">STUDENT FEEDBACK HIGHLIGHTS</span>
+          <h2>Rated 4.8★ Across 140+ Public Reviews</h2>
+          <p class="section-desc">
+            Summary of recurring praise themes reported in public directory listings — keeping this demo transparent without fabricating individual quotes.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3>Strong Fundamentals</h3>
+            <p>Aspirants frequently highlight grassroot-level concept teaching that builds confidence for students starting from scratch.</p>
+            <span class="review-src">Recurring Theme • Public Reviews</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3>Experienced Faculty</h3>
+            <p>Guidance from dedicated instructors helps learners navigate complex SSC, Railway, and civil service syllabus topics step by step.</p>
+            <span class="review-src">Recurring Theme • Public Reviews</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3>Quality Study Notes</h3>
+            <p>Well-organized study materials and regular practice sessions are cited as major time-savers during exam revision.</p>
+            <span class="review-src">Recurring Theme • Public Reviews</span>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h3>Personal Attention</h3>
+            <p>Structured, manageable batch sizes keep classrooms focused and make it easier to ask questions without hesitation.</p>
+            <span class="review-src">Recurring Theme • Public Reviews</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-side">
+          <span class="eyebrow">COMMON QUESTIONS</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Answers to what new students and parents in Balasore usually ask before joining a batch.</p>
+          <div class="faq-note">
+            <strong>Tip for the owner:</strong> On the live website, you can easily add PDF syllabus downloads, exam notification alerts, and official result banners here.
+          </div>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Visit Section -->
+    <section class="section section--tinted" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="eyebrowContact">VISIT &amp; ENQUIRE</span>
+            <h2 data-i18n="headingContact">Start Your Preparation in Azimabad</h2>
+            <p class="section-desc">
+              Submit this form to preview instant enquiry confirmation and a ready-to-send WhatsApp message template.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-col">
+            <div class="info-card">
+              <h3>Center Details</h3>
+              <ul class="info-list">
+                <li>
+                  <span class="info-ico" aria-hidden="true">📍</span>
+                  <div>
+                    <strong>Address</strong>
+                    <span>Near Sarpmind College, Azimabad,<br />Balasore, Odisha – 756001</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="info-ico" aria-hidden="true">🕒</span>
+                  <div>
+                    <strong>Timings</strong>
+                    <span>Mon – Sat: 6:00 AM – 10:00 PM<br />Sunday: Closed</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="info-ico" aria-hidden="true">📞</span>
+                  <div>
+                    <strong>Phone / WhatsApp <span class="sample-tag">Demo</span></strong>
+                    <span>+91 XXXXX XXXXX <em>(replace with official number)</em></span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Stylized Landmark Map Card -->
+            <div class="map-card" role="img" aria-label="Stylized landmark map near Sarpmind College, Azimabad, Balasore">
+              <div class="map-card__grid" aria-hidden="true"></div>
+              <div class="map-road map-road--h"></div>
+              <div class="map-road map-road--v"></div>
+              <div class="map-pin map-pin--college">
+                <span class="map-dot"></span>
+                <span>Sarpmind College</span>
+              </div>
+              <div class="map-pin map-pin--main">
+                <span class="map-pulse"></span>
+                <span class="map-dot map-dot--main"></span>
+                <strong>Mission Success</strong>
+              </div>
+              <div class="map-pin map-pin--area">
+                <span>Azimabad • Balasore 756001</span>
+              </div>
+              <div class="map-card__bar">
+                <span>Near Sarpmind College, Azimabad</span>
+                <button type="button" class="copy-addr-btn" id="copyAddressBtn">Copy Address</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3>Request a Callback / Fee Details</h3>
+            <p class="form-sub">No spam — demo form validates in-page without sending external data.</p>
+
+            <form id="enquiryForm" novalidate>
+              <div class="form-row">
+                <label class="field">
+                  <span>Full Name *</span>
+                  <input type="text" id="enqName" name="name" placeholder="e.g. Subham Das" required />
+                  <small class="field-err" id="errName"></small>
+                </label>
+                <label class="field">
+                  <span>Mobile / WhatsApp Number *</span>
+                  <input type="tel" id="enqPhone" name="phone" placeholder="10-digit number" maxlength="10" inputmode="numeric" required />
+                  <small class="field-err" id="errPhone"></small>
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label class="field">
+                  <span>Target Exam *</span>
+                  <select id="enqCourse" name="course" required>
+                    <option value="SSC (CGL / CHSL / MTS / GD)">SSC (CGL / CHSL / MTS / GD)</option>
+                    <option value="Railway (RRB NTPC / Group D / ALP)">Railway (RRB NTPC / Group D / ALP)</option>
+                    <option value="UPSC Foundation">UPSC Foundation</option>
+                    <option value="OPSC / Banking Enquiry">OPSC / Banking (Enquiry)</option>
+                    <option value="General Tutorials">General Tutorials</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Preferred Batch Slot</span>
+                  <select id="enqSlot" name="slot">
+                    <option value="Morning (6:30 AM – 10:00 AM)">Morning (6:30 AM – 10:00 AM)</option>
+                    <option value="Day (10:30 AM – 2:00 PM)">Day (10:30 AM – 2:00 PM)</option>
+                    <option value="Evening (4:00 PM – 8:30 PM)">Evening (4:00 PM – 8:30 PM)</option>
+                    <option value="Flexible / Need Guidance">Flexible / Need Guidance</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Question or Background (Optional)</span>
+                <textarea id="enqNote" name="note" rows="3" placeholder="e.g. Final year graduate, starting preparation from basics..."></textarea>
+              </label>
+
+              <button type="submit" class="btn btn--amber btn--lg btn--full">
+                Submit Enquiry (Preview)
+              </button>
+            </form>
+
+            <div class="enquiry-success" id="enquirySuccess" hidden>
+              <div class="success-icon">✓</div>
+              <h4>Demo Enquiry Captured!</h4>
+              <p id="successSummary"></p>
+              <div class="wa-preview">
+                <span class="micro-label">GENERATED WHATSAPP MESSAGE</span>
+                <pre id="waMessageText"></pre>
+                <div class="wa-actions">
+                  <button type="button" class="btn btn--teal btn--sm" id="copyWaBtn">Copy Message</button>
+                  <button type="button" class="btn btn--outline btn--sm" id="resetFormBtn">Send Another</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <rect width="40" height="40" rx="10" fill="#173A5C"/>
+              <path d="M9 28L16.5 13L21.5 22L25.5 16L31 28H9Z" fill="#E8921F"/>
+              <circle cx="29" cy="11.5" r="3" fill="#2DD4BF"/>
+              <path d="M9 31.5H31" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>Mission Success</strong>
+            <small>Azimabad, Balasore • ଓଡ଼ିଶା</small>
+          </span>
+        </div>
+        <p>
+          Competitive exam coaching near Sarpmind College, Azimabad, Balasore. Focused guidance for SSC, Railway, and UPSC aspirants.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#why-us">Why Mission Success</a></li>
+          <li><a href="#batches">Batch Timetable</a></li>
+          <li><a href="#mock-test">3-Min Mock Test</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Exams Covered</h4>
+        <ul>
+          <li><a href="#courses">SSC CGL / CHSL / MTS / GD</a></li>
+          <li><a href="#courses">RRB NTPC / Group D / ALP</a></li>
+          <li><a href="#courses">UPSC Foundation</a></li>
+          <li><a href="#contact">State Govt &amp; Banking Enquiry</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Suggested Domain</h4>
+        <p class="footer-domain-note">
+          Because <em>missionsuccess.co.in</em> belongs to an unrelated institute in West Bengal, we recommend claiming:
+        </p>
+        <div class="domain-chips">
+          <span>missionsuccessbalasore.in</span>
+          <span>missionsuccessbls.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>Demo Concept for Mission Success, Balasore • Sample data used for preview.</span>
+      <span>Mon–Sat: 6:00 AM – 10:00 PM • Sun: Closed</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a href="#mock-test" class="mobile-bar__item">
+      <span>📝</span>
+      <small>Mock Test</small>
+    </a>
+    <a href="#batches" class="mobile-bar__item">
+      <span>🕒</span>
+      <small>Batches</small>
+    </a>
+    <button type="button" class="mobile-bar__cta open-demo-modal" data-course="SSC Foundation">
+      Book Free Demo
+    </button>
+  </div>
+
+  <!-- Course Syllabus Modal -->
+  <div class="modal-backdrop" id="syllabusModal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="syllabusTitle">
+      <button type="button" class="modal__close" data-close-modal="syllabusModal" aria-label="Close modal">&times;</button>
+      <span class="eyebrow" id="syllabusBadge">COURSE SYLLABUS</span>
+      <h3 id="syllabusTitle"></h3>
+      <p class="modal__desc" id="syllabusDesc"></p>
+      <div class="syllabus-meta" id="syllabusMeta"></div>
+      <div class="syllabus-list-wrap">
+        <h4>Key Modules Covered <span class="sample-tag">Sample Structure</span></h4>
+        <ul class="syllabus-list" id="syllabusList"></ul>
+      </div>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--amber" id="syllabusBookBtn">Book Free Demo for This Course</button>
+        <button type="button" class="btn btn--outline" data-close-modal="syllabusModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Free Demo Class Booking Modal -->
+  <div class="modal-backdrop" id="demoModal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <button type="button" class="modal__close" data-close-modal="demoModal" aria-label="Close modal">&times;</button>
+      <span class="eyebrow">FREE ORIENTATION</span>
+      <h3 id="demoModalTitle">Book a Free Demo Class</h3>
+      <p class="modal__desc">
+        Visit Mission Success near Sarpmind College, Azimabad and experience the teaching style before enrolling.
+      </p>
+
+      <form id="demoModalForm" novalidate>
+        <label class="field">
+          <span>Student Name *</span>
+          <input type="text" id="modalName" placeholder="Your full name" required />
+          <small class="field-err" id="errModalName"></small>
+        </label>
+        <label class="field">
+          <span>Phone Number *</span>
+          <input type="tel" id="modalPhone" placeholder="10-digit mobile number" maxlength="10" inputmode="numeric" required />
+          <small class="field-err" id="errModalPhone"></small>
+        </label>
+        <div class="form-row">
+          <label class="field">
+            <span>Select Course</span>
+            <select id="modalCourse">
+              <option value="SSC Foundation">SSC (CGL / CHSL / MTS / GD)</option>
+              <option value="Railway Express">Railway (NTPC / Group D / ALP)</option>
+              <option value="UPSC Foundation">UPSC Foundation</option>
+              <option value="OPSC / Banking">OPSC / Banking Enquiry</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Preferred Day</span>
+            <select id="modalDay">
+              <option value="Tomorrow (Mon–Sat)">Next Open Day (Mon–Sat)</option>
+              <option value="This Week — Morning">This Week — Morning</option>
+              <option value="This Week — Evening">This Week — Evening</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit" class="btn btn--amber btn--lg btn--full">Confirm Demo Slot (Preview)</button>
+      </form>
+
+      <div class="modal-success" id="demoModalSuccess" hidden>
+        <div class="success-icon">✓</div>
+        <h4>Seat Request Previewed!</h4>
+        <p id="demoModalSuccessText"></p>
+        <button type="button" class="btn btn--navy btn--full" data-close-modal="demoModal">Back to Website</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- In-page Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
