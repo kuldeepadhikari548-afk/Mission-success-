@@ -162,7 +162,8 @@
 
   const menuBtn = $("#menuBtn");
   const mobileDrawer = $("#mobileDrawer");
-  menuBtn.addEventListener("click", () => {
+  menuBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
     const open = mobileDrawer.hidden;
     mobileDrawer.hidden = !open;
     menuBtn.setAttribute("aria-expanded", String(open));
@@ -171,6 +172,12 @@
     mobileDrawer.hidden = true;
     menuBtn.setAttribute("aria-expanded", "false");
   }));
+  document.addEventListener("click", (e) => {
+    if (!mobileDrawer.hidden && !mobileDrawer.contains(e.target) && !menuBtn.contains(e.target)) {
+      mobileDrawer.hidden = true;
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
 
   // -------------------------------------------------------
   // EN / ଓଡ଼ିଆ Switcher
@@ -262,6 +269,7 @@
     el.hidden = false;
     el.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    document.body.classList.add("modal-open");
   }
   function closeModal(id) {
     const el = document.getElementById(id);
@@ -269,12 +277,16 @@
     el.setAttribute("aria-hidden", "true");
     if (!$$(".modal-backdrop").some((b) => !b.hidden)) {
       document.body.style.overflow = "";
+      document.body.classList.remove("modal-open");
     }
   }
   $$("[data-close-modal]").forEach((btn) => btn.addEventListener("click", () => closeModal(btn.dataset.closeModal)));
   $$(".modal-backdrop").forEach((bd) => bd.addEventListener("click", (e) => { if (e.target === bd) closeModal(bd.id); }));
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") $$(".modal-backdrop").forEach((b) => { if (!b.hidden) closeModal(b.id); });
+    if (e.key === "Escape") {
+      $$(".modal-backdrop").forEach((b) => { if (!b.hidden) closeModal(b.id); });
+      if (!mobileDrawer.hidden) { mobileDrawer.hidden = true; menuBtn.setAttribute("aria-expanded", "false"); }
+    }
   });
 
   // -------------------------------------------------------
@@ -438,12 +450,12 @@
     const tbody = $("#batchTableBody");
     tbody.innerHTML = list.map((b) => `
       <tr>
-        <td><strong>${escHtml(b.name)}</strong></td>
-        <td>${escHtml(b.time)}</td>
-        <td>${escHtml(b.level)}</td>
-        <td>${escHtml(b.focus)}</td>
-        <td><span class="seat-badge ${b.statusCls}">● ${escHtml(b.status)}</span></td>
-        <td><button type="button" class="btn btn--amber btn--sm js-b-demo" data-course="${escHtml(b.name)}">Book Demo</button></td>
+        <td data-label="Batch"><strong>${escHtml(b.name)}</strong></td>
+        <td data-label="Timing">${escHtml(b.time)}</td>
+        <td data-label="Level">${escHtml(b.level)}</td>
+        <td data-label="Focus">${escHtml(b.focus)}</td>
+        <td data-label="Status"><span class="seat-badge ${b.statusCls}">● ${escHtml(b.status)}</span></td>
+        <td data-label="Action"><button type="button" class="btn btn--amber btn--sm js-b-demo" data-course="${escHtml(b.name)}">Book Demo</button></td>
       </tr>
     `).join("");
     $$(".js-b-demo", tbody).forEach((btn) => btn.addEventListener("click", () => openDemoModal(btn.dataset.course)));
@@ -998,16 +1010,16 @@
     }
     tbody.innerHTML = filtered.map((l) => `
       <tr>
-        <td>${escHtml(l.date)}</td>
-        <td><strong>${escHtml(l.name)}</strong><br /><small style="color:#526275;">+91 ${escHtml(l.phone)}</small></td>
-        <td>${escHtml(l.course)}<br /><small style="color:#526275;">${escHtml(l.slot)}</small></td>
-        <td>${escHtml(l.source)}</td>
-        <td>
+        <td data-label="Date">${escHtml(l.date)}</td>
+        <td data-label="Student"><div><strong>${escHtml(l.name)}</strong><br /><small style="color:#526275;">+91 ${escHtml(l.phone)}</small></div></td>
+        <td data-label="Course"><div>${escHtml(l.course)}<br /><small style="color:#526275;">${escHtml(l.slot)}</small></div></td>
+        <td data-label="Source">${escHtml(l.source)}</td>
+        <td data-label="Status">
           <select class="status-sel js-lead-status" data-id="${l.id}">
             ${["New", "Contacted", "Demo Done", "Admitted"].map((s) => `<option value="${s}" ${l.status === s ? "selected" : ""}>${s}</option>`).join("")}
           </select>
         </td>
-        <td style="white-space:nowrap;">
+        <td data-label="Actions" style="white-space:nowrap;">
           <button type="button" class="btn btn--outline btn--sm js-lead-rec" data-id="${l.id}">Receipt</button>
           <button type="button" class="btn btn--danger btn--sm js-lead-del" data-id="${l.id}">Del</button>
         </td>
